@@ -1,0 +1,197 @@
+[
+  {
+    "questionNo": "Q1.",
+    "question": "What were the children doing at the beginning of the poem?",
+    "options": [
+      "Reading a book",
+      "Playing outside",
+      "Sleeping"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2.",
+    "question": "What happened to the speaker while playing?",
+    "options": [
+      "The speaker fell into the water",
+      "The speaker tripped on a stone",
+      "The speaker lost a shoe"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3.",
+    "question": "What problem did the speaker face with the kite?",
+    "options": [
+      "The kite tore",
+      "The kite flew away",
+      "The kite got stuck in a tree"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q4.",
+    "question": "Which animal appeared during the race?",
+    "options": [
+      "A squirrel",
+      "A rabbit",
+      "A dog"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5.",
+    "question": "What is the main idea of the poem?",
+    "options": [
+      "A day full of fun and small adventures",
+      "Learning how to fly a kite",
+      "Watching animals in the forest"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q6.",
+    "question": " Fill in the blank with the correct interjection.<br>______! We won the football match.",
+    "options": [
+      "Hurray",
+      "Ouch",
+      "Alas"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q7.",
+    "question": " Fill in the blank with the correct interjection.<br>______! That rainbow looks beautiful.",
+    "options": [
+      "Alas",
+      "Phew",
+      "Wow"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q8.",
+    "question": " Fill in the blank with the correct interjection.<br>______! I hurt my finger while closing the door.",
+    "options": [
+      "Hey",
+      "Ouch",
+      "Ah"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9.",
+    "question": " Fill in the blank with the correct interjection.<br>______! My favourite toy is broken.",
+    "options": [
+      "Alas",
+      "Yippie",
+      "Wow"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q10.",
+    "question": " Fill in the blank with the correct interjection.<br>______! I forgot to bring my lunch.",
+    "options": [
+      "Hurray",
+      "Oh",
+      "Yippie"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q11.",
+    "question": " Fill in the blank with the correct interjection.<br>______! Our class is going on a picnic today.",
+    "options": [
+      "Yippie",
+      "Eh",
+      "Alas"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q12.",
+    "question": " Fill in the blank with the correct interjection.<br>______! I finished my homework just in time.",
+    "options": [
+      "Wow",
+      "Ouch",
+      "Phew"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q13.",
+    "question": " Fill in the blank with the correct interjection.<br>______! This cool breeze feels so nice.",
+    "options": [
+      "Ah",
+      "Alas",
+      "Ouch"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q14.",
+    "question": " Fill in the blank with the correct interjection.<br>______! Did you hear that strange sound?",
+    "options": [
+      "Hurray",
+      "Yippie",
+      "Eh"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q15.",
+    "question": "<br> Fill in the blank with the correct interjection.<br>______! Come here and look at this butterfly.",
+    "options": [
+      "Ouch",
+      "Hey",
+      "Alas"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q16.",
+    "question": "“Hurray” is used to show happiness or excitement.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q17.",
+    "question": "“Ouch” is used when someone feels pain.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q18.",
+    "question": "“Wow” is used to show anger.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q19.",
+    "question": "“Alas” shows sadness or disappointment.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q20.",
+    "question": "“Yippie” is used when someone feels bored.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  }
+]
